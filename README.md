@@ -5,7 +5,7 @@ a cost estimator and a small JSON API.
 
 ## Architecture
 
-![Eman platform architecture](docs/diagrams/eman_platform_architecture.png)
+<p align="center"><img src="docs/diagrams/eman_platform_architecture.png" alt="Eman platform architecture" width="840"></p>
 
 ## Features
 
